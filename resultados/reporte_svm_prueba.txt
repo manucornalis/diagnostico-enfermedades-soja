@@ -1,0 +1,19 @@
+                       precision    recall  f1-score   support
+
+  alternarialeaf-spot       0.72      1.00      0.84        49
+          anthracnose       1.00      1.00      1.00        24
+     bacterial-blight       1.00      1.00      1.00        10
+    bacterial-pustule       1.00      1.00      1.00        10
+           brown-spot       0.90      0.68      0.78        38
+       brown-stem-rot       1.00      1.00      1.00        23
+         charcoal-rot       1.00      1.00      1.00        10
+diaporthe-stem-canker       1.00      1.00      1.00        10
+         downy-mildew       1.00      1.00      1.00        10
+   frog-eye-leaf-spot       0.90      0.68      0.78        41
+     phytophthora-rot       1.00      1.00      1.00        31
+       powdery-mildew       1.00      1.00      1.00        10
+    purple-seed-stain       1.00      1.00      1.00        10
+
+             accuracy                           0.91       276
+            macro avg       0.96      0.95      0.95       276
+         weighted avg       0.92      0.91      0.91       276
